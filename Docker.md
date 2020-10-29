@@ -109,6 +109,8 @@ image : - docker.io/nginx/nginx
           <registry>/<repo>/<image>
 
 
+
+[Adding registry](https://docs.docker.com/registry/deploying/)
 Registry stores all image names 
 
 gcr.io/kubernetes-e2e-test-images/dnsutils >> google registry which is available for public
