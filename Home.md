@@ -18,13 +18,23 @@
 
 ## Concepts 
 
+### Docker 
+
+[Docker commands](https://github.com/tushtk/Stackrace/wiki/Docker_commands)
+
+[Docker](https://github.com/tushtk/Stackrace/wiki/Docker)
+
+
+### Generic concepts 
+
 1. Linux OS 
 2. Containerization
-    [Docker](https://github.com/tushtk/Stackrace/wiki/Docker)
 3. Network protocols/layers - 
 4. DNS
 5. Data warehousing concepts
 6. Micro services 
+
+### Code templates 
 
 [Cookie cutter - ms](https://github.com/python-microservices/cookiecutter-pyms)
 
