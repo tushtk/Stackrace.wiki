@@ -12,6 +12,9 @@
 
 ## Database
 1. Cassandra
+
+ Datastax
+[workshop](https://github.com/DataStax-Academy/cassandra-workshop-series)
 2. DB2
 3. Postgres
 4. mySQL
