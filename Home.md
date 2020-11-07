@@ -19,7 +19,7 @@
 3. Postgres
 4. mySQL
 
-## Concepts 
+## Ci/Cd 
 
 ### Docker 
 
@@ -27,6 +27,11 @@
 
 [Docker](https://github.com/tushtk/Stackrace/wiki/Docker)
 
+### Git 
+
+git reset --hard origin/master
+
+## Concepts
 
 ### Generic concepts 
 
