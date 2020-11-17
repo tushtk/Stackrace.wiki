@@ -16,33 +16,42 @@
 
 > Addition 
 
-P(A or B) = P(A) + P(B) + P(A and B) 
+   P(A or B) = P(A) + P(B) + P(A and B) 
 
 > Conditional Probability 
 
-P(A/B)  =  P(A and B) / P(B)
+   P(A/B)  =  P(A and B) / P(B)
 
 > Multiplication RUle 
 
-p(A and B) = P(A/B) * P(B) 
-p(A and B) = P(A) * P(B)    # if A and B are independent 
-
-
-
-
-Bayes Theorem --
-
+   p(A and B) = P(A/B) * P(B) 
+   p(A and B) = P(A) * P(B)    # if A and B are independent 
 Conditional probability
 Marginal probability - 
 
-Contingency table >> 
+
+
+
+==  Bayes Theorem -- Thomas Bayes (18th Century)
+
+Extension of conditional probability 
+
+=== Contingency table >> 
 
 https://i.stack.imgur.com/8YuSA.jpg
 
 
-https://www.researchgate.net/publication/270846510/figure/tbl1/AS:614170068267015@1523440963350/5-Contingency-Table-for-the-Disposition-Two-Way-Chi-Square-Analysis.png
+=== Permutation and Combination 
+
+https://www.onlinemathlearning.com/image-files/permutations-combinations.png 
+
+
 
 
 === Chai-square Automatic Interaction Detector (CHAID)  
 Gordon V Kass (1980)
 For discovering relationship between Discrete variables 
+
+https://www.researchgate.net/publication/270846510/figure/tbl1/AS:614170068267015@1523440963350/5-Contingency-Table-for-the-Disposition-Two-Way-Chi-Square-Analysis.png
+
+
