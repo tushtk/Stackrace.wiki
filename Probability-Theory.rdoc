@@ -58,8 +58,20 @@ Conditions of applying binomial distribution (Bernoulli Process)
 * There are only 2 outcomes possible
 * Probability of success is same throughout n trials
 
+== Poisson probability distribution 
+
+Number of defects is poisson
+number of defective pieces is binomial distribution 
 
 
+== Normal probability distribution 
+
+Bell shaped 
+Departure from the mean is same
+
+the tails run parallel to x axis - asymptotic
+
+ 
 === Chai-square Automatic Interaction Detector (CHAID)  
 Gordon V Kass (1980)
 For discovering relationship between Discrete variables 
