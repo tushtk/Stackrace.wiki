@@ -7,20 +7,44 @@ What defines the average behavior.
 
 === Pattern Identifiers
 
-Probability Distribution
+Probability Distribution/Risk management tools 
 
-* Standard Deviation
+* Standard Deviation - departure from the central value
 * Range
 
-
-((*Correlation does not imply causation.*))
+A fat bell curve shows a less accurate results, whereas a thin curve gives a more accurate distribution.
 
 
      
-![bell curve](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Normal_Distribution_PDF.svg/340px-Normal_Distribution_PDF.svg.png)
+https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Normal_Distribution_PDF.svg/340px-Normal_Distribution_PDF.svg.png
 
 Standard Deviation 
 
-![std](https://sixsigmastudyguide.com/wp-content/uploads/2020/04/standard-deviation-calculations.png)
+https://sixsigmastudyguide.com/wp-content/uploads/2020/04/standard-deviation-calculations.png
 
-Sometimes
+
+      "Standard deviations do not add; Variances do"
+
+While calculating sample standard deviation, there are 3 estimates 
+1. Unbiased estimate 
+2. Efficient estimate
+3. Consistent estimate
+
+Inorder to get an unbiased estimate (n-1) to be used as denominator instead of 'n' while calculating sample standard deciation
+
+
+=== Box plot (Box whisker plot)  - Outlier identifier - IQR
+
+https://www.onlinemathlearning.com/image-files/box-plot.png
+
+
+A data point is an outlier if its outside the range  (1.5*IQR + Q3) - (Q1- 1.5*IQR)
+
+https://miro.medium.com/max/18000/1*2c21SkzJMf3frPXPAR_gZA.png
+ 
+https://www.dimanoinmano.it/img/463472/full/scienze/matematica-e-ingegneria/an-introduction-to-probability-theory-and-its-applications-volume-1.jpg
+
+
+
+      "Correlation does not imply causation."
+ 
