@@ -66,10 +66,15 @@ number of defective pieces is binomial distribution
 
 == Normal probability distribution 
 
-Bell shaped 
-Departure from the mean is same
+Bell shaped ; symmetrical about mean ; Departure from the mean is same; the tails run parallel to x axis - asymptotic
 
-the tails run parallel to x axis - asymptotic
+https://www.gstatic.com/education/formulas/images_long_sheet/en/normal_distribution.svg
+
+== Standard normal distribution 
+
+STandardize data so that Mean will be zero and SD = 1 ;
+
+Z-score = (x-Mu)/sigma
 
  
 === Chai-square Automatic Interaction Detector (CHAID)  
