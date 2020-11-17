@@ -1,0 +1,25 @@
+=== Introduction to probability (William feller, vol1 & vol 2)
+
+
+* Probability – the chance that an uncertain event will occur (always between 0 and 1)
+* Impossible Event – an event that has no chance of occurring (probability = 0)
+* Certain Event – an event that is sure to occur (probability = 1)
+
+
+
+* Apriori probability  - Based on prior knowledge of the process (known) 
+* Empirical probability - Calculated probability
+* Subjective probability - Based on personal opinion/experience 
+
+
+Bayes Theorem --
+
+Conditional probability
+Marginal probability - 
+
+Contingency table >> 
+
+https://i.stack.imgur.com/8YuSA.jpg
+
+
+https://www.researchgate.net/publication/270846510/figure/tbl1/AS:614170068267015@1523440963350/5-Contingency-Table-for-the-Disposition-Two-Way-Chi-Square-Analysis.png
