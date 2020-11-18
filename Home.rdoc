@@ -51,13 +51,12 @@ python templates - https://github.com/austinjung/python-microservices
 
 
 ==  Analytics
-
 https://github.com/tushtk/Stackrace/wiki/Analytics
-
-Statistical Analysis: intro - https://github.com/tushtk/Stackrace/wiki/Statistical-Analysis
 
 
 == Statistics Reference
+
+https://github.com/tushtk/Stackrace/wiki/Statistics---Table-of-contents
 
 == Devops
 1. VM
