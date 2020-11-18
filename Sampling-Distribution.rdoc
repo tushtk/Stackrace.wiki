@@ -1,0 +1,16 @@
+= Normal Distribution
+
+mean = Mu
+sd = sigma
+
+Sample distribution
+mean =xbar
+sd = sigma/sqrt(n)
+
+sample sd is called the standard error.
+Standard error is the difference between sample variance and population variance
+
+
+Linderberg  levy - Central Limit theorem 
+
+As sample size is large, xbar distribution approaches normal distribution
