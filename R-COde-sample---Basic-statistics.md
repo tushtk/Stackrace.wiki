@@ -39,4 +39,12 @@ rpivotTable(myd)
 
      plot(x,y)
 
+### Plots 
+    plot(sales$Parking,sales$sale)
+
+    summary(sales$Parking)
+
+     hist(sales$sales)
+
+
 
