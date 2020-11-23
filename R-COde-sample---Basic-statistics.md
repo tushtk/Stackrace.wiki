@@ -1,9 +1,15 @@
-setwd("C:/Users/tusht/Downloads/GL/")
-myd = read.csv("CardioGoodFitness.csv")
-summary(myd)
-attach(myd)
-# Product wise sumary 
-by(myd, INDICES = Product, FUN=summary)
+`setwd("C:/Users/tusht/Downloads/GL/")`
+
+`myd = read.csv("CardioGoodFitness.csv")`
+
+`summary(myd)`
+
+`attach(myd)`
+
+`# Product wise sumary `
+
+`by(myd, INDICES = Product, FUN=summary)`
+
 
 f = table(as.vector(Miles))
 Mode =names(frequency)[f=max(f)]
@@ -17,3 +23,20 @@ boxplot(Miles)
 install.packages("rpivotTable")
 library(rpivotTable)
 rpivotTable(myd)
+
+###  Read file 
+     library(Rserve)
+
+     sales = read.csv(file.choose())
+
+     names(sales)
+
+     dim(sales)
+
+     summary(sales) 
+
+     attach(sales)
+
+     plot(x,y)
+
+
