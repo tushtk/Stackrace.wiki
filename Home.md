@@ -4,14 +4,10 @@
 
 No | Topic | section | Link | Status
 --|---------------------| ------------------------------|-------------------------- | --------
-I | Data Science 
-1 | | Statistics |  https://github.com/tushtk/Stackrace/wiki/Table-of-contents
-2 | | Analytics | https://github.com/tushtk/Stackrace/wiki/Analytics
+I | Data Science | | [Link](https://github.com/tushtk/Stackrace/wiki/Data-Science)
 II | Programming | 
 1 |  | COBOL | 
-2 |  | Python   | .
-. |  | |  Code templates  - Cookie cutter - ms https://github.com/python-microservices/cookiecutter-pyms
-. |  | | python templates -   https://github.com/austinjung/python-microservices
+2 |  | Python   | [Link](https://github.com/tushtk/Stackrace/wiki/Python-Code-reference)
 3 |  | R | | 
 4 |  | C++ | | 
 5 |  | Java | | 
