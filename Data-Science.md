@@ -2,8 +2,10 @@
 # Data Science  
 
 
- 1. [Statistics](https://github.com/tushtk/Stackrace/wiki/Table-of-contents)
- 2. SMDM 
+ 1. Basic statistics 
+> * [Statistics](https://github.com/tushtk/Stackrace/wiki/Table-of-contents)
+ 2. SMDM
+> * [ANOVA](https://github.com/tushtk/Stackrace/wiki/ANOVA)
  3. Advanced Statistics 
  4. Predictive Modeling 
  
