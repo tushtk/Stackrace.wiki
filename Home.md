@@ -1,21 +1,16 @@
-= Stackrace
-
 # Table of contents
 
-No | Topic | section |Status
---|---------------------| ------------------------------|-------------------------- 
-I | [Data Science](https://github.com/tushtk/Stackrace/wiki/Data-Science)
-II | Programming | 
-1 |  | [Python](https://github.com/tushtk/Stackrace/wiki/Python-Code-reference)
-2 |  | [R](https://github.com/tushtk/Stackrace/wiki/R-code-ref)  
-3 |  | Django/flask/type script  | | 
-III | Database | | 
-1 | | [NoSQL](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 
-2 | | [SQL - RDBMS](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
-IV| [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
-V | [Concepts](https://github.com/tushtk/Stackrace/wiki/Concepts)   || 
-VI| Interview Reference | | 
-1 | | |  
+No| Topic | Status
+--|---------------------| ------------------------------------------------------- 
+1 | [Data Science](https://github.com/tushtk/Stackrace/wiki/Data-Science)
+2 | [Python](https://github.com/tushtk/Stackrace/wiki/Python-Code-reference)
+3 | [R](https://github.com/tushtk/Stackrace/wiki/R-code-ref)  
+4 | Django/flask/type script  |
+5 | [NoSQL DB](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 
+6 | [SQL DB](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
+7 | [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
+8 | [Concepts](https://github.com/tushtk/Stackrace/wiki/Concepts)   |
+9 | Interview Reference | 
 
 
 
