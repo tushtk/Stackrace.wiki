@@ -1,7 +1,7 @@
 = Stackrace
 
 
-== Programming/frameworks
+# Programming/frameworks
 1. COBOL
 2. Python
 3. R
@@ -50,13 +50,12 @@ AWS certification - https://github.com/tushtk/Stackrace/wiki/aws---Certification
 
 No | Topic | section | Link
 --|---------------------| ------------------------------|--------------------------
-Statistics | Basics | https://github.com/tushtk/Stackrace/wiki/Table-of-contents
-
-1. |  Database | Cassandra - Datastax
-Workshop series - https://git hub.com/DataStax-Academy/cassandra-workshop-series
-2. DB2
-3. Postgres
-4. mySQL
+1 | Statistics | Basics | https://github.com/tushtk/Stackrace/wiki/Table-of-contents
+4 | Database | | 
+a | | Cassandra - Datastax |  Workshop series - https://git hub.com/DataStax-Academy/cassandra-workshop-series
+b | | DB2 | 
+c | | Postgres | 
+d | | mySQL | 
 
 == Ci/Cd 
 
