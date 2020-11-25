@@ -1,14 +1,6 @@
 = Stackrace
 
 
-# Programming/frameworks
-1. COBOL
-2. Python
-3. R
-4. C++
-5. Java
-6. Go
-7. Django/flask/type script
 
 === Code templates 
 
@@ -50,8 +42,16 @@ AWS certification - https://github.com/tushtk/Stackrace/wiki/aws---Certification
 
 No | Topic | section | Link
 --|---------------------| ------------------------------|--------------------------
-1 | Statistics | Basics | https://github.com/tushtk/Stackrace/wiki/Table-of-contents
-4 | Database | | 
+A | Statistics | Basics | https://github.com/tushtk/Stackrace/wiki/Table-of-contents
+B | Programming/frameworks | | 
+1 | COBOL | | 
+2 | Python  | | 
+3 | R | | 
+4 | C++ | | 
+5 | Java | | 
+6 | Go | | 
+7 | Django/flask/type script  | | 
+C | Database | | 
 a | | Cassandra - Datastax |  Workshop series - https://git hub.com/DataStax-Academy/cassandra-workshop-series
 b | | DB2 | 
 c | | Postgres | 
