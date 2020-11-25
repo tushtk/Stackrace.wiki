@@ -14,15 +14,12 @@ II | Programming |
 6 |  | Go | | 
 7 |  | Django/flask/type script  | | 
 III | Database | | 
-1 | | Cassandra - Datastax |  [workshop](https://github.com/DataStax-Academy/cassandra-workshop-series)
-2 | | DB2 | 
-3 | | Postgres | 
-d | | mySQL | 
-IV | DevOps /platform/ Cloud | |  https://github.com/tushtk/Stackrace/wiki/Devops| 
-1 | | AWS  | AWS certification - https://github.com/tushtk/Stackrace/wiki/aws---Certification
-2 | | Docker  | Docker commands - https://github.com/tushtk/Stackrace/wiki/Docker_commands
-. | | | https://github.com/tushtk/Stackrace/wiki/Docker
-3 | | Git  | git reset --hard origin/master
+1 | | [NoSQL](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 
+2 | | [RDBMS](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
+IV | DevOps /platform/ Cloud | [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
+1 | | [AWS](https://github.com/tushtk/Stackrace/wiki/AWS)
+2 | | [Docker](https://github.com/tushtk/Stackrace/wiki/Docker) 
+3 | | [git](https://github.com/tushtk/Stackrace/wiki/Git-reference) 
 V | | Concepts || 
 1 | | Linux OS 
 2 | | Containerization
