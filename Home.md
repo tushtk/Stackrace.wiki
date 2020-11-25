@@ -12,7 +12,7 @@ II | Programming |
 III | Database | | 
 1 | | [NoSQL](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 
 2 | | [SQL - RDBMS](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
-IV| DevOps /platform/ Cloud | [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
+IV| [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
 V | [Concepts](https://github.com/tushtk/Stackrace/wiki/Concepts)   || 
 VI| Interview Reference | | 
 1 | | |  
