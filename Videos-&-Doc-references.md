@@ -12,6 +12,8 @@
 
 6. [How to handle skewed data - Fstat/ box-cox transformation ]()
 
+7. [Interview Questions](https://www.edureka.co/blog/interview-questions/data-science-interview-questions/)
+
 ## No-SQL database
 1. [Cassandra Deploy using Kubernetes](https://github.com/DataStax-Academy/cassandra-workshop-series/tree/master/week2-DataModel)
 
