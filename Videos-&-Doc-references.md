@@ -1,5 +1,5 @@
- 
-## Data Science 
+# Data Science 
+
 1. [Deploying models in cloud](https://towardsdatascience.com/simple-way-to-deploy-machine-learning-models-to-cloud-fd58b771fdcf)
 
 2. [tensorflow serving](https://medium.com/innovation-machine/deploying-object-detection-model-with-tensorflow-serving-7f12ee59b036)
@@ -13,6 +13,10 @@
 6. [How to handle skewed data - Fstat/ box-cox transformation ]()
 
 7. [Interview Questions](https://www.edureka.co/blog/interview-questions/data-science-interview-questions/)
+
+
+## DevOps
+ [kubernetes-vs-docker-swarm](https://phoenixnap.com/blog/kubernetes-vs-docker-swarm) 
 
 ## No-SQL database
 1. [Cassandra Deploy using Kubernetes](https://github.com/DataStax-Academy/cassandra-workshop-series/tree/master/week2-DataModel)
