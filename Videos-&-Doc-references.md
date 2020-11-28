@@ -14,6 +14,9 @@
 
 7. [Interview Questions](https://www.edureka.co/blog/interview-questions/data-science-interview-questions/)
 
+8. [Realtime facemask detector](https://analyticsindiamag.com/real-time-face-mask-detector-with-tensorflow-object-detection/)
+_ocr tesseract_
+
 
 ## DevOps
  [kubernetes-vs-docker-swarm](https://phoenixnap.com/blog/kubernetes-vs-docker-swarm) 
@@ -23,8 +26,11 @@
 
 ## Redis
 
-https://medium.com/better-programming/dockerizing-and-pythonizing-redis-41b1340979de
-
+[Redis labs](https://redislabs.com/lp/python-redis/)
+[Linking Containers](https://rominirani.com/docker-tutorial-series-part-8-linking-containers-69a4e5bf50fb#.s7izi6ujd)
+[Python & docker](https://medium.com/better-programming/dockerizing-and-pythonizing-redis-41b1340979de)
+[Docker and python](https://medium.com/hackernoon/docker-tutorial-getting-started-with-python-redis-and-nginx-81a9d740d091)
+[Redis on windows](https://techcommunity.microsoft.com/t5/educator-developer-blog/containers-redis-8211-running-redis-on-windows-with-docker/ba-p/378314)
 
 ## Docs 
 
