@@ -6,8 +6,8 @@ No| Topic | Status
 2 | [Python](https://github.com/tushtk/Stackrace/wiki/Python-Code-reference)
 3 | [R](https://github.com/tushtk/Stackrace/wiki/R-code-ref)  
 4 | Django/flask/type script  |
-5 | [NoSQL DB](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 
-6 | [SQL DB](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
+5 | [NoSQL](https://github.com/tushtk/Stackrace/wiki/NoSQL-Database) 👍 [SQLDB](https://github.com/tushtk/Stackrace/wiki/SQL-Database)  
+6 | [Data Streaming](https://github.com/tushtk/Stackrace/wiki/Data-Streaming) 🥇
 7 | [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
 8 | [Concepts](https://github.com/tushtk/Stackrace/wiki/Concepts)   |
 9 | Interview Reference | 
