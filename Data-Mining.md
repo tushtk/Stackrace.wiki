@@ -28,3 +28,15 @@ This is done using Silhouette coeff.
 `sihouette(cluster-matrix,distance-matrix)`
 
 
+## Processing mixed type of data
+
+1. categorical data can be individually clustered and then stratified based on categories 
+
+one hot encoding
+
+2. ordinal numbers will be coverted to numerics ; Rank normalization will be done 
+
+max rand -min rank
+
+3. nominal numbers can be range normalized 
+
