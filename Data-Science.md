@@ -7,7 +7,8 @@
  2. SMDM
 > * [ANOVA](https://github.com/tushtk/Stackrace/wiki/ANOVA)
  3. Advanced Statistics 
- 4. Predictive Modeling 
+ 4. [Data Mining](https://github.com/tushtk/Stackrace/wiki/Data-Mining)
+ 5. Predictive Modeling 
  
 
 
