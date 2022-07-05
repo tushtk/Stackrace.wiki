@@ -11,7 +11,10 @@ No| Topic | Status
 7 | [Devops](https://github.com/tushtk/Stackrace/wiki/Devops)
 8 | [Concepts](https://github.com/tushtk/Stackrace/wiki/Concepts)   |
 9 | Interview Reference | 
-10| [Videos](https://github.com/tushtk/Stackrace/wiki/Videos-to-watch)
+10| [Videos](https://github.com/tushtk/Stackrace/wiki/Videos-to-watch)|
+Latest|
+11| Installing Kafka in VM|
+
 
 
 
