@@ -13,7 +13,7 @@ No| Topic | Status
 9 | Interview Reference | 
 10| [Videos](https://github.com/tushtk/Stackrace/wiki/Videos-to-watch)|
 Latest|
-11| Installing Kafka in VM|
+11| [Installing Kafka in VM](https://github.com/tushtk/Stackrace/wiki/Installing-Kafka-in-VM)|
 
 
 
